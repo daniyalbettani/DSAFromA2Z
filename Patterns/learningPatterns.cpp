@@ -125,28 +125,26 @@ void print9(int n)
     }
 }
 
+void print10(int n)
+{
+    for (int i = 0; i <= n; i++)
+    {
+        int start = 1;
+        if (i % 2 == 0)
+            start = 1;
+        else
+            (start = 0);
+        for (int j = 0; j <= i; j++)
+        {
+            cout << start;
+            start = 1 - start;
+        }
+        cout << endl;
+    }
+}
 int main()
 {
-    // int n;
-    // cin >> n;
-    // print1(n);
-    // int x;
-    // cin >> x;
-    // print2(x);
-
-    // int y;
-    // cin >> y;
-    // print3(y);
-
-    // int z;
-    // cin >> z;
-    // print4(z);
-
-    // int a;
-    // cin >> a;
-    // print5(a);
-
     int n;
     cin >> n;
-    print9(n);
+    print10(n);
 }
