@@ -251,9 +251,67 @@ void print16(int n)
     }
 }
 
+void print17(int n)
+{
+    for (int i = 0; i < n; i++)
+    {
+        for (char ch = 'E' - i; ch <= 'E'; ch++)
+        {
+            cout << " " << ch;
+        }
+        cout << endl;
+    }
+}
+
+void print18(int n)
+{
+    int intS = 0;
+    for (int i = 0; i <= n; i++)
+    {
+        // stars
+        for (int j = 0; j <= n - i; j++)
+        {
+            cout << "*";
+        }
+        // space
+        for (int k = 0; k <= intS; k++)
+        {
+            cout << " ";
+        }
+        // stars
+        for (int j = 0; j <= n - i; j++)
+        {
+            cout << "*";
+        }
+        intS += 2;
+        cout << endl;
+    }
+    int iniS = 8;
+    for (int i = 0; i <= n; i++)
+    {
+        // stars
+        for (int j = 1; j <= i; j++)
+        {
+            cout << "*";
+        }
+        // space
+        for (int k = 0; k < iniS; k++)
+        {
+            cout << " ";
+        }
+        // stars
+        for (int j = 1; j <= i; j++)
+        {
+            cout << "*";
+        }
+        intS -= 2;
+        cout << endl;
+    }
+}
+
 int main()
 {
     int n;
     cin >> n;
-    print16(n);
+    print18(n);
 }
