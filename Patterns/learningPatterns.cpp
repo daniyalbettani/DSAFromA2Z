@@ -286,7 +286,7 @@ void print18(int n)
         intS += 2;
         cout << endl;
     }
-    int iniS = 8;
+    int iniS = 2 * n - 2;
     for (int i = 0; i <= n; i++)
     {
         // stars
@@ -309,9 +309,41 @@ void print18(int n)
     }
 }
 
+void print19(int n)
+{
+    int space = 2 * n - 2;
+    for (int i = 1; i <= 2 * n - 1; i++)
+    {
+        int stars = i;
+        if (i > n)
+            stars = 2 * n - i;
+        // stars
+        for (int j = 1; j <= stars; j++)
+        {
+            cout << "*";
+        }
+        // space
+        for (int k = 1; k <= space; k++)
+        {
+            cout << " ";
+        }
+        // stars
+
+        for (int j = 1; j <= stars; j++)
+        {
+            cout << "*";
+        }
+        cout << endl;
+        if (i >= n)
+            space += 2;
+        else
+            space -= 2;
+    }
+}
+
 int main()
 {
     int n;
     cin >> n;
-    print18(n);
+    print19(n);
 }
