@@ -3,7 +3,7 @@ using namespace std;
 
 // void print1(int n)
 // {
-//     for (int i = 0; i < n; i++)
+//     for (int i = 0; i < n; i++) // O(n2) n square, pehla loop 0 se start horaha hai aur n time chal rha hai, aur inner loop bhi 0 se start horaha hai aur n times chal raha hia,
 //     {
 //         for (int j = 0; j < n; j++)
 //         {
@@ -13,7 +13,7 @@ using namespace std;
 //     }
 // }
 
-// void print2(int n)
+// void print2(int n) // es program ki TC n2 becuase outer loop will run for n times, like for the first time its 1, the second time its 2, 3,4,5 ....n-1 times, so the sum of n natural number has the well known formula n(n+1)/2 => n2+n/2, now apply the Big O simplification rules, rewrite to seprate terms 1/2n2+1/2n, 
 // {
 //     for (int i = 0; i < n; i++)
 //     {
@@ -25,9 +25,9 @@ using namespace std;
 //     }
 // }
 
-// void print3(int y)
+// void print3(int n)
 // {
-//     for (int i = 1; i <= y; i++)
+//     for (int i = 1; i <= n; i++)
 //     {
 //         for (int j = 1; j <= i; j++)
 //         {
