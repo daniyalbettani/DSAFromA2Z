@@ -13,9 +13,9 @@ using namespace std;
 //     }
 // }
 
-// void print2(int x)
+// void print2(int n)
 // {
-//     for (int i = 0; i < x; i++)
+//     for (int i = 0; i < n; i++)
 //     {
 //         for (int j = 0; j <= i; j++)
 //         {
